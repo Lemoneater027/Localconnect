@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Local Connect — Agri Marketplace</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Sora:wght@300;400;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- SMS/WhatsApp Banner -->
+<div class="sms-banner">
+  <div class="sms-banner-text">
+    <strong>📱 No smartphone? No problem!</strong>
+    Get buyer alerts via SMS on any basic phone — completely free for farmers.
+  </div>
+  <button class="btn-sms-signup" onclick="showToast('📲','SMS Alerts Enabled!','You will receive buyer notifications on your registered mobile number.')">Register for SMS Alerts</button>
+</div>
+
+<!-- Header -->
+<header>
+  <a href="#" class="logo">
+    <div class="logo-icon">🌾</div>
+    <div>
+      <div class="logo-text">Local Connect</div>
+      <span class="logo-sub">Agri Marketplace</span>
+    </div>
+  </a>
+  <nav>
+    <a href="#listings">Browse Produce</a>
+    <a href="#farmers">Farmers</a>
+    <a href="#how">How it Works</a>
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="setLang('en',this)">EN</button>
+      <button class="lang-btn" onclick="setLang('kh',this)">খাসি</button>
+      <button class="lang-btn" onclick="setLang('mz',this)">Mizo</button>
+      <button class="lang-btn" onclick="setLang('hi',this)">हि</button>
+    </div>
+    <button class="btn-post" onclick="openModal()">+ List Produce</button>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-label" id="heroLabel">Northeast India's Farmer-First Marketplace</div>
+    <h1 class="hero-title" id="heroTitle">Fresh from the <em>Hills</em> to Your Table</h1>
+    <p class="hero-subtitle" id="heroSub">Connecting small farmers in Meghalaya, Mizoram & Assam directly with buyers — in your language, on your terms.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">1,240+</div><div class="stat-label">Active Farmers</div></div>
+      <div class="stat"><div class="stat-num">380+</div><div class="stat-label">Produce Listed</div></div>
+      <div class="stat"><div class="stat-num">4 States</div><div class="stat-label">Covered</div></div>
+    </div>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="openModal()">🌿 List Your Harvest</button>
+      <button class="btn-secondary" onclick="document.getElementById('listings').scrollIntoView({behavior:'smooth'})">Browse Produce →</button>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-badge">🏅 Organic Verified</div>
+    <div class="produce-card">
+      <div class="produce-emoji">
+        <img src="DriedRawTurmeric.webp" alt="Turmeric" style="width:100%;height:100%;object-fit:cover;border-radius:8px">
+      </div>
+      <div class="produce-info">
+        <div class="produce-name">Turmeric / হালধি</div>
+        <div class="produce-price">₹85/kg</div>
+        <div class="produce-farmer">👩‍🌾 Meena, Ri Bhoi</div>
+      </div>
+    </div>
+    <div class="produce-card">
+      <div class="produce-emoji">
+        <img src="ginger.webp" alt="Ginger" style="width:100%;height:100%;object-fit:cover;border-radius:8px">
+      </div>
+      <div class="produce-info">
+        <div class="produce-name">Ginger / আদা</div>
+        <div class="produce-price">₹60/kg</div>
+        <div class="produce-farmer">👨‍🌾 Lalruata, Aizawl</div>
+      </div>
+    </div>
+    <div class="produce-card">
+      <div class="produce-emoji">
+        <img src="mustard-greens-scaled-1_1.jpg" alt="Mustard Greens" style="width:100%;height:100%;object-fit:cover;border-radius:8px">
+      </div>
+      <div class="produce-info">
+        <div class="produce-name">Mustard Greens</div>
+        <div class="produce-price">₹25/kg</div>
+        <div class="produce-farmer">👩‍🌾 Pari, Churachandpur</div>
+      </div>
+    </div>
+    <div class="produce-card">
+      <div class="produce-emoji">
+        <img src="kingchilli.webp" alt="King Chilli" style="width:100%;height:100%;object-fit:cover;border-radius:8px">
+      </div>
+      <div class="produce-info">
+        <div class="produce-name">King Chilli / ভূত জলকিয়া</div>
+        <div class="produce-price">₹420/kg</div>
+        <div class="produce-farmer">👨‍🌾 Hemanta, Kohima</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Language Showcase -->
+<div class="section" style="padding-top:0">
+  <div class="section-label">Speak Your Language</div>
+  <div class="lang-showcase">
+    <div class="lang-card"><div class="lang-name">Khasi (Meghalaya)</div><div class="lang-sample">Nongkynmaw Rynsan</div><div class="lang-translation">"Fresh Produce Market"</div></div>
+    <div class="lang-card"><div class="lang-name">Mizo (Mizoram)</div><div class="lang-sample">Mimal Vanzai Bazaar</div><div class="lang-translation">"Local Organic Bazaar"</div></div>
+    <div class="lang-card"><div class="lang-name">Assamese</div><div class="lang-sample">স্থানীয় কৃষি বজাৰ</div><div class="lang-translation">"Local Agriculture Market"</div></div>
+    <div class="lang-card"><div class="lang-name">Hindi</div><div class="lang-sample">स्थानीय कृषि बाज़ार</div><div class="lang-translation">"Local Farm Marketplace"</div></div>
+  </div>
+</div>
+
+<!-- Search & Listings -->
+<div class="section" id="listings">
+  <div class="section-header">
+    <div class="section-label">Browse Produce</div>
+    <div class="section-title" id="browseTitle">Fresh from the Farm</div>
+  </div>
+  <div class="search-bar-wrapper">
+    <div class="search-input-group" style="flex:2">
+      <span>🔍</span>
+      <input type="text" id="searchInput" placeholder="Search produce, farmer name, village…" oninput="filterListings()"/>
+    </div>
+    <select class="filter-select" id="stateFilter" onchange="filterListings()">
+      <option value="">All States</option>
+      <option>Meghalaya</option><option>Mizoram</option>
+      <option>Assam</option><option>Manipur</option><option>Nagaland</option>
+    </select>
+    <select class="filter-select" id="categoryFilter" onchange="filterListings()">
+      <option value="">All Categories</option>
+      <option>Spices</option><option>Vegetables</option>
+      <option>Fruits</option><option>Grains</option><option>Herbs</option>
+    </select>
+    <button class="btn-search" onclick="filterListings()">🌿 Search</button>
+  </div>
+  <div class="filter-chips" id="filterChips">
+    <div class="chip active" onclick="setChip(this,'')">All</div>
+    <div class="chip" onclick="setChip(this,'organic')">🌿 Organic</div>
+    <div class="chip" onclick="setChip(this,'Spices')">🌶️ Spices</div>
+    <div class="chip" onclick="setChip(this,'Vegetables')">🥬 Vegetables</div>
+    <div class="chip" onclick="setChip(this,'Fruits')">🍋 Fruits</div>
+    <div class="chip" onclick="setChip(this,'Grains')">🌾 Grains</div>
+    <div class="chip" onclick="setChip(this,'Herbs')">🌿 Herbs</div>
+  </div>
+  <div class="listings-grid" id="listingsGrid"></div>
+</div>
+
+<!-- Farmer Spotlight -->
+<div class="spotlight-strip" id="farmers">
+  <div class="spotlight-inner">
+    <div class="spotlight-label">Our Farmers</div>
+    <div class="spotlight-title">Meet the Growers 👩‍🌾</div>
+    <div class="farmers-row" id="farmersRow"></div>
+  </div>
+</div>
+
+<!-- How It Works -->
+<div class="how-section" id="how">
+  <div class="how-inner">
+    <div class="section-label">Simple & Accessible</div>
+    <div class="section-title">How Local Connect Works</div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div class="step-icon">📱</div>
+        <div class="step-title">List in Your Language</div>
+        <div class="step-desc">Farmers post listings in Khasi, Mizo, Assamese, Hindi or English. Take a photo, set your price — done in 2 minutes.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-icon">🔍</div>
+        <div class="step-title">Buyers Discover You</div>
+        <div class="step-desc">City buyers search and filter produce by location, type, or price. Your listing reaches markets across the region.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-icon">📩</div>
+        <div class="step-title">Instant Notification</div>
+        <div class="step-desc">When a buyer clicks "I'm Interested," you get an SMS on any basic phone — no smartphone needed.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <div class="step-icon">🤝</div>
+        <div class="step-title">Connect & Sell Direct</div>
+        <div class="step-desc">No middlemen. You agree on quantity, delivery, and price directly with the buyer. Keep 100% of the margin.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-logo">🌾 Local Connect</div>
+  <p>Empowering small farmers across Northeast India</p>
+  <p style="margin-top:6px">Available in Khasi · Mizo · Assamese · Hindi · English</p>
+  <p style="margin-top:10px;font-size:0.72rem">SMS Helpline: <a href="tel:18001234567">1800-123-4567</a> (Toll Free) &nbsp;|&nbsp; <a href="#">Privacy</a> &nbsp;|&nbsp; <a href="#">Terms</a></p>
+</footer>
+
+<!-- Post Listing Modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">🌿 List Your Produce</div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Produce Name</label>
+      <input class="form-input" id="formName" placeholder="e.g. Organic Turmeric / হালধি" />
+    </div>
+    <div class="form-group">
+      <label class="form-label">Name in Regional Language</label>
+      <input class="form-input" id="formRegionalName" placeholder="e.g. খাসি: Sniang Dkhar / Mizo: Uikhur" />
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label">Category</label>
+        <select class="form-select" id="formCategory">
+          <option value="">Select…</option>
+          <option>Spices</option><option>Vegetables</option>
+          <option>Fruits</option><option>Grains</option><option>Herbs</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">State / Region</label>
+        <select class="form-select" id="formState">
+          <option>Meghalaya</option><option>Mizoram</option>
+          <option>Assam</option><option>Manipur</option><option>Nagaland</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label">Price (₹ per kg)</label>
+        <input class="form-input" type="number" id="formPrice" placeholder="e.g. 85" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Available Quantity (kg)</label>
+        <input class="form-input" type="number" id="formQty" placeholder="e.g. 200" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Description</label>
+      <textarea class="form-textarea" id="formDesc" placeholder="Describe your produce — freshness, growing method, available from when…"></textarea>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Upload Photo</label>
+      <div class="upload-area">
+        <input type="file" accept="image/*" onchange="handleImageUpload(this)" />
+        <div class="upload-icon" id="uploadIcon">📷</div>
+        <div class="upload-text"><strong>Tap to upload</strong> or drag photo here<br/><span style="font-size:0.72rem;color:#a0622a">JPG, PNG, up to 5MB</span></div>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Your Mobile Number</label>
+      <input class="form-input" type="tel" id="formPhone" placeholder="+91 9XXXXXXXXX" />
+    </div>
+    <div class="form-group">
+      <label class="form-label">Get Notified When Buyers Are Interested</label>
+      <div class="notify-options">
+        <div class="notify-option selected" id="notifySMS" onclick="toggleNotify('SMS')">
+          <div class="notify-option-icon">📟</div>
+          <div><div class="notify-option-text">SMS</div><div class="notify-option-sub">Any basic phone</div></div>
+        </div>
+        <div class="notify-option" id="notifyWA" onclick="toggleNotify('WA')">
+          <div class="notify-option-icon">💬</div>
+          <div><div class="notify-option-text">WhatsApp</div><div class="notify-option-sub">Smartphone needed</div></div>
+        </div>
+        <div class="notify-option" id="notifyBoth" onclick="toggleNotify('Both')">
+          <div class="notify-option-icon">🔔</div>
+          <div><div class="notify-option-text">Both</div><div class="notify-option-sub">Maximum reach</div></div>
+        </div>
+      </div>
+    </div>
+    <button class="btn-submit" onclick="submitListing()">🌾 Publish My Listing</button>
+  </div>
+</div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast">
+  <div class="toast-icon" id="toastIcon">🎉</div>
+  <div>
+    <div class="toast-title" id="toastTitle">Listing Published!</div>
+    <div class="toast-body" id="toastBody">Buyers will be notified via SMS & WhatsApp.</div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/listings.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
